@@ -1,6 +1,8 @@
 # Port Redirect
 Port Redirect: reads a COM (serial) port and types the data into another app
 
+![Screenshot](https://github.com/RemusRigo/PortRedirect-VB.NET/blob/main/Screenshots/Screenshot.png)
+
 
 
 ## Author
@@ -25,26 +27,32 @@ Port Redirect: reads a COM (serial) port and types the data into another app
 
 ## User's Guide
 
-See the [User's Guide](UsersGuide.md) for downloads, installation and settings.
+See the [User's Guide](Users%20Guide.md) for downloads, installation and settings.
 
 
 
 ## Statistics
 
-![VB.NET](https://img.shields.io/badge/Language-VB.NET-blue)
+![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
+<br>
 ![API](https://img.shields.io/badge/API-Kernel32-lightblue)
 ![API](https://img.shields.io/badge/API-User32-lightblue)
-![.NET10.0](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
-![VS](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
-![JSON](https://img.shields.io/badge/File-JSON-yellow)
+<br>
+![Runtime](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
+<br>
+![IDE](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
+<br>
+![File](https://img.shields.io/badge/File-JSON-yellow)
 <br>
 ![status](https://img.shields.io/badge/status-completed-brightgreen) 
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/RemusRigo/PortRedirect-VB.NET/total)
+<br>
+![Downloads](https://img.shields.io/github/downloads/RemusRigo/PortRedirect-VB.NET/total)
 
 
 
 ## Roadmap
 
+* 2026-12-06: Fix: IDE error for multiple frameworks
 * 2026-06-07: Fix: some defaults
 * 2026-06-07: Add: button to open current log file
 * 2026-06-07: Add: .NET port listening method (using System.IO.Ports.SerialPort)
